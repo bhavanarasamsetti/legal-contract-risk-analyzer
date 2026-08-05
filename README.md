@@ -1,19 +1,16 @@
 # ⚖️ LexAI – AI-Powered Legal Contract Risk Analyzer
 AI-powered legal contract analysis platform using Hybrid RAG, OpenAI GPT-4o-mini, Pinecone, FastAPI, React, Google Cloud Run, and Vercel.
+<p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-412991?logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-Vector_DB-0F766E)
+![Google Cloud Run](https://img.shields.io/badge/Google_Cloud_Run-4285F4?logo=googlecloud&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
-
-![React](https://img.shields.io/badge/React-Frontend-61DAFB)
-
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-black)
-
-![Pinecone](https://img.shields.io/badge/Pinecone-VectorDB-purple)
-
-![Cloud Run](https://img.shields.io/badge/Google%20Cloud-Cloud%20Run-blue)
-
-![Vercel](https://img.shields.io/badge/Vercel-Deployed-black)
+</p>
 
 An end-to-end **Retrieval-Augmented Generation (RAG)** application that analyzes legal contracts, identifies potential legal risks, answers contract-specific questions with evidence-backed responses, and provides actionable recommendations before signing.
 
@@ -29,7 +26,7 @@ LexAI combines **Hybrid Retrieval (BM25 + Vector Search)**, **OpenAI GPT-4o-mini
 | 🌐 Live Application | https://legal-contract-risk-analyzer-blue.vercel.app |
 | ⚙️ Backend API | https://lexai-backend-610039392906.europe-west3.run.app |
 | 📚 Swagger Docs | https://lexai-backend-610039392906.europe-west3.run.app/docs |
-| 💻 GitHub Repository | https://github.com/bhavanarasamsetti/legal-contract-risk-analyzer |
+
 ---
 
 <p align="center">
@@ -85,6 +82,7 @@ The system also performs legal risk assessment by generating:
   <img src="screenshots/system-architecture.png" width="1000"/>
 </p>
 
+The system combines Hybrid Retrieval (BM25 + Dense Vector Search), Large Language Models, vector databases, and evaluation frameworks to provide grounded and explainable legal contract analysis.
 
 # System Workflow
 
@@ -366,6 +364,15 @@ npm run dev
 - Enterprise workspace management
 
 ---
+
+# Author
+
+**Bhavana Rasamsetti**
+
+AI Engineer | Full Stack Developer
+
+- 💻 GitHub: https://github.com/bhavanarasamsetti
+- 💼 LinkedIn: https://www.linkedin.com/in/bhavana-rasamsetti-a89191349/
 
 # License
 
