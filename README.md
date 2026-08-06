@@ -369,7 +369,7 @@ npm run dev
 
 **Bhavana Rasamsetti**
 
-AI Engineer | Full Stack Developer
+AI Engineer | Generative AI • RAG • LLM Applications
 
 - 💻 GitHub: https://github.com/bhavanarasamsetti
 - 💼 LinkedIn: https://www.linkedin.com/in/bhavana-rasamsetti-a89191349/
