@@ -23,7 +23,6 @@ LexAI combines **Hybrid Retrieval (BM25 + Vector Search)**, **OpenAI GPT-4o-mini
 
 | Resource | Link |
 |----------|------|
-| 🌐 Live Application | https://legal-contract-risk-analyzer-blue.vercel.app |
 | ⚙️ Backend API | https://lexai-backend-610039392906.europe-west3.run.app |
 | 📚 Swagger Docs | https://lexai-backend-610039392906.europe-west3.run.app/docs |
 
@@ -368,8 +367,6 @@ npm run dev
 # Author
 
 **Bhavana Rasamsetti**
-
-AI Engineer | Generative AI • RAG • LLM Applications
 
 - 💻 GitHub: https://github.com/bhavanarasamsetti
 - 💼 LinkedIn: https://www.linkedin.com/in/bhavana-rasamsetti-a89191349/
